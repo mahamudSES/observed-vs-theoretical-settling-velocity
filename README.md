@@ -1,5 +1,5 @@
 # Observed vs Theoretical Settling Velocity
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mahamudSES/observed-vs-theoretical-settling-velocity/blob/main/observed_vs_theoretical.ipynb)
 A reproducible educational workflow for comparing observed velocities against Stokes-law calculations using Python.
 
 **All observations and treatment densities are synthetic. No original research measurements are included.** Treatment labels are illustrative; the generator imposes no treatment or water effect.
