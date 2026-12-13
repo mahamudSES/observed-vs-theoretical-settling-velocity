@@ -1,1 +1,19 @@
-
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Observed vs Theoretical Settling Velocity"
+type: software
+authors:
+  - given-names: "Hasan"
+    family-names: "Md Mahamud"
+    orcid: "https://orcid.org/0009-0005-8158-8452"
+repository-code: "https://github.com/mahamudSES/observed-vs-theoretical-settling-velocity"
+url: "https://github.com/mahamudSES/observed-vs-theoretical-settling-velocity"
+abstract: "A reproducible Python workflow for comparing observed and Stokes-law-calculated settling velocities using synthetic data, statistical summaries, and scientific visualizations."
+keywords:
+  - microplastics
+  - soil aggregates
+  - settling velocity
+  - Stokes law
+  - synthetic data
+  - Python
+  - reproducible research
