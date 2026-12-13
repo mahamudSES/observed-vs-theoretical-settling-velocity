@@ -3,8 +3,8 @@ message: "If you use this software, please cite it using the metadata below."
 title: "Observed vs Theoretical Settling Velocity"
 type: software
 authors:
-  - given-names: "Hasan"
-    family-names: "Md Mahamud"
+  - given-names: "Md Mahamud"
+    family-names: "Hasan"
     orcid: "https://orcid.org/0009-0005-8158-8452"
 repository-code: "https://github.com/mahamudSES/observed-vs-theoretical-settling-velocity"
 url: "https://github.com/mahamudSES/observed-vs-theoretical-settling-velocity"
