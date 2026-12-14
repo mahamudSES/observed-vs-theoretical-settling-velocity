@@ -27,14 +27,24 @@ Run all cells from the repository root. Alternatively, open the notebook in Goog
 
 ## Method
 
-**Stokes' Law:**
+**Stokes' Law:** <p align="center">
+  <i>v</i> = 
+  <i>gd</i><sup>2</sup>(ρ<sub>p</sub> − ρ<sub>f</sub>) / 18η
+</p> in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864.
+
+
+**Absolute percentage deviation:**
 
 <p align="center">
-  <img src="https://latex.codecogs.com/svg.image?v%3D%5Cfrac%7Bg%20d%5E2%28%5Crho_p-%5Crho_f%29%7D%7B18%5Ceta%7D" alt="Stokes' Law" />
+  Absolute percentage deviation (%) = 
+  100 × |Calculated − Observed| / Observed
 </p>
 
-in m/s using
-in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864. Absolute percentage deviation = `100*abs(calculated-observed)/observed`. Individual ratio = `calculated/observed`. The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
+**Individual ratio:**
+
+<p align="center">
+  Individual ratio = Calculated / Observed
+</p> The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
 
 ## Example outputs
 
