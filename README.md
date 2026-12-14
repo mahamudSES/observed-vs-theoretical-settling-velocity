@@ -27,9 +27,11 @@ Run all cells from the repository root. Alternatively, open the notebook in Goog
 
 ## Method
 
-Stokes reference velocity: $$
+Stokes reference velocity: 
+$$
 v = \frac{g d^2 (\rho_p-\rho_f)}{18\eta}
-$$ in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864. Absolute percentage deviation = `100*abs(calculated-observed)/observed`. Individual ratio = `calculated/observed`. The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
+$$
+in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864. Absolute percentage deviation = `100*abs(calculated-observed)/observed`. Individual ratio = `calculated/observed`. The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
 
 ## Example outputs
 
