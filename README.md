@@ -27,11 +27,12 @@ Run all cells from the repository root. Alternatively, open the notebook in Goog
 
 ## Method
 
-**Stokes' Law:** <p align="center">
-  <i>v</i> = 
-  <i>gd</i><sup>2</sup>(ρ<sub>p</sub> − ρ<sub>f</sub>) / 18η
-</p> in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864.
 
+**Stokes' Law:**
+
+$$v_s = \frac{gd^2(\rho_p-\rho_f)}{18\mu}$$
+
+The calculated settling velocity is expressed in m/s using SI units. Multiply by 86400 for m/day. Observed µm/s values are multiplied by 0.0864.
 
 **Absolute percentage deviation:**
 
