@@ -36,16 +36,12 @@ The calculated settling velocity is expressed in m/s using SI units. Multiply by
 
 **Absolute percentage deviation:**
 
-<p align="center">
-  Absolute percentage deviation (%) = 
-  100 × |Calculated − Observed| / Observed
-</p>
+$$\text{Absolute percentage deviation (\%)}=\frac{|v_{\mathrm{cal}}-v_{\mathrm{obs}}|}{v_{\mathrm{obs}}}\times100$$
 
 **Individual ratio:**
 
-<p align="center">
-  Individual ratio = Calculated / Observed
-</p> The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
+$$R_i=\frac{v_{\mathrm{cal},i}}{v_{\mathrm{obs},i}}$$
+The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
 
 ## Example outputs
 
