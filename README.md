@@ -44,21 +44,26 @@ $$R_i=\frac{v_{\mathrm{cal},i}}{v_{\mathrm{obs},i}}$$
 
 The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
 
+
 ## Example outputs
+
+![Feret diameter vs settling velocity](outputs/feret_stokes.png)
+
+*Figure 1. Relationship between Feret diameter and settling velocity in (A) freshwater and (B) seawater. Points represent synthetic observations, solid lines represent fitted linear trends, and dashed lines represent Stokes' law predictions. Both axes are logarithmically scaled.*
 
 ![Observed versus calculated](outputs/exp_vs_theo_by_size_range.png)
 
-*Figure 1. Comparison of synthetic observed and Stokes-predicted settling velocities across particle size classes and treatments in freshwater and seawater.*
+*Figure 2. Comparison of synthetic observed and Stokes-predicted settling velocities across particle size classes and treatments in freshwater and seawater. The dashed line represents the 1:1 relationship.*
 
 ![Mean individual ratio](outputs/Normal_OF_Heatmap.png)
 
-*Figure 2. Heatmap of mean individual velocity ratios (calculated/observed) across particle size classes and treatments in freshwater and seawater.*
+*Figure 3. Heatmap of mean individual velocity ratios (calculated/observed) across particle size classes and treatments in freshwater and seawater.*
 
 ![Median-based ratio](outputs/D50_OF_Heatmap.png)
 
-*Figure 3. Heatmap of median-based velocity ratios, calculated using the Stokes-predicted velocity at the median Feret diameter (D50) divided by the median synthetic observed velocity.*
+*Figure 4. Heatmap of median-based velocity ratios, calculated using the Stokes-predicted velocity at the median Feret diameter (D50) divided by the median synthetic observed velocity.*
 
-Three Excel summary tables and PNG/SVG heatmaps are exported to `outputs/`.
+Three Excel summary tables and four graphical outputs are exported to `outputs/`. The Feret diameter-based visualization and both heatmaps are available in PNG and SVG formats.
 
 ## Scientific limitations
 
