@@ -36,7 +36,7 @@ The calculated settling velocity is expressed in m/s using SI units. Multiply by
 
 **Absolute percentage deviation:**
 
-$$\text{Absolute percentage deviation (\%)}=\frac{|v_{\mathrm{cal}}-v_{\mathrm{obs}}|}{v_{\mathrm{obs}}}\times100$$
+$$\text{Absolute percentage deviation (}\char37\text{)}=\frac{|v_{\mathrm{cal}}-v_{\mathrm{obs}}|}{v_{\mathrm{obs}}}\times100$$
 
 **Individual ratio:**
 
