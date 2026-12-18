@@ -41,6 +41,7 @@ $$\text{Absolute percentage deviation (\%)}=\frac{|v_{\mathrm{cal}}-v_{\mathrm{o
 **Individual ratio:**
 
 $$R_i=\frac{v_{\mathrm{cal},i}}{v_{\mathrm{obs},i}}$$
+
 The D50 ratio is calculated at median diameter and divided by median observed velocity; it is not the mean individual ratio. A ratio >1 indicates overestimation; <1 indicates underestimation.
 
 ## Example outputs
