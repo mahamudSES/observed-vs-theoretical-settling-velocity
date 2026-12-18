@@ -48,9 +48,15 @@ The D50 ratio is calculated at median diameter and divided by median observed ve
 
 ![Observed versus calculated](outputs/exp_vs_theo_by_size_range.png)
 
+*Figure 1. Comparison of synthetic observed and Stokes-predicted settling velocities across particle size classes and treatments in freshwater and seawater.*
+
 ![Mean individual ratio](outputs/Normal_OF_Heatmap.png)
 
+*Figure 2. Heatmap of mean individual velocity ratios (calculated/observed) across particle size classes and treatments in freshwater and seawater.*
+
 ![Median-based ratio](outputs/D50_OF_Heatmap.png)
+
+*Figure 3. Heatmap of median-based velocity ratios, calculated using the Stokes-predicted velocity at the median Feret diameter (D50) divided by the median synthetic observed velocity.*
 
 Three Excel summary tables and PNG/SVG heatmaps are exported to `outputs/`.
 
